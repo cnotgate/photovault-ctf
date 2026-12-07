@@ -1,0 +1,5 @@
+# File >100 MB tidak bisa di-push ke GitHub. Upload lewat Releases.
+release-assets/*.zip
+*.tar
+*.tar.gz
+ALEAPP_Output_*/
